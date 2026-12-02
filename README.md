@@ -1,5 +1,3 @@
-[ 🌐 عربي ](README.ar.md) | [ 🇩🇪 Deutsch ](README.de.md) | [ 🇫🇷 Français ](README.fr.md) | [ 🇳🇱 Nederlands ](README.nl.md) | [ 🇪🇸 Español ](README.sp.md) | [ 🇬🇧 English ](README.md)
-
 # Landed Cost Calculation Benchmark & Supply Chain Reconciliation Excel Toolkit
 <img width="1518" height="860" alt="image" src="https://github.com/user-attachments/assets/e6c4d633-0392-45bf-b6c4-7038c97a7351" />
 
