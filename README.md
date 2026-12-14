@@ -466,7 +466,7 @@ Theseus Workshop turns established business and operational logic into practical
 
 Explore adjacent workbooks in the Theseus Workshop catalog that support related stages of cross-border sourcing, logistics costing, wholesale pricing, and cash management:
 
-* [**b2b-pricing-landed-cost-excel-model**](https://github.com/HyVoid/b2b-pricing-landed-cost-excel-model) — Calculate SKU-level landed costs, cost-to-serve, and pocket-margin price waterfalls to simulate cross-border wholesale profitability.
+* [**b2b-pricing-landed-cost-excel-model**](https://github.com/HyVoid/B2B-Distribution-Pricing) — Calculate SKU-level landed costs, cost-to-serve, and pocket-margin price waterfalls to simulate cross-border wholesale profitability.
 
 * [**Multi-Currency-Trade-Financial-Analyzer**](https://github.com/HyVoid/Multi-Currency-Trade-Financial-Analyzer) — Measure multi-currency trade profitability across cross-border operations after currency effects.
 
