@@ -446,7 +446,7 @@ This product is maintained and improved through practical use and user feedback.
 
 * **Ideas & improvements:** [Suggest an improvement](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
 
-* **Report a bug or issue:** [Open the product issue form](https://github.com/HyVoid/landed-cost-calculator-excel/issues) *(use the **Report a bug** issue form in this repository and include the edition/workbook version, affected sheet or workflow area, expected vs. actual result, and reproducible steps)*
+* **Report a bug or issue:** [Open the product issue form](https://github.com/HyVoid/landed-cost-calculator-excel/issues/new?template=bug-report.yml) *(use the **Report a bug** issue form in this repository and include the edition/workbook version, affected sheet or workflow area, expected vs. actual result, and reproducible steps)*
 
 * **Product updates & changelog:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
 
