@@ -474,11 +474,11 @@ Explore adjacent workbooks in the Theseus Workshop catalog that support related 
 
 * [**cross-entity-logistics-console**](https://github.com/HyVoid/cross-entity-logistics-console) — Consolidate customs clearance and fleet execution data into a single container-level profitability view.
 
-* [**warehouse-billing-excel-template**](https://github.com/HyVoid/warehouse-billing-excel-template) — Calculate warehouse storage, handling, and transport charges into auditable customer billing statements.
+* [**Warehouse-Billing-tracker**](https://github.com/HyVoid/Warehouse-Billing-tracker) — Calculate warehouse storage, handling, and transport charges into auditable customer billing statements.
 
-* [**food-manufacturing-cost-calculator-excel**](https://github.com/HyVoid/food-manufacturing-cost-calculator-excel) — Allocate factory labor, utilities, overhead, and material costs to every SKU for true unit manufacturing economics.
+* [**food-manufacturing-cost-calculator**](https://github.com/HyVoid/food-manufacturing-cost-calculator) — Allocate factory labor, utilities, overhead, and material costs to every SKU for true unit manufacturing economics.
 
-* [**ecommerce-profit-calculator-excel**](https://github.com/HyVoid/ecommerce-profit-calculator-excel) — Reconstruct true order-level profitability by reconciling sales payouts, shipping costs, payment fees, and marketplace commissions across multi-channel e-commerce operations.
+* [**E-commerce-Profit-Margin**](https://github.com/HyVoid/E-commerce-Profit-Margin) — Reconstruct true order-level profitability by reconciling sales payouts, shipping costs, payment fees, and marketplace commissions across multi-channel e-commerce operations.
 
 * [**rolling-cashflow-forecast**](https://github.com/HyVoid/rolling-cashflow-forecast) — Forecast future liquidity under changing operational, purchasing, and financial assumptions.
 
