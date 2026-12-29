@@ -6,9 +6,9 @@ Rather than replacing your ERP, general ledger, or customs broker, this toolkit 
 
 **Once shared freight, customs duty, port handling, FX swings, allocation rules, and post-sale retailer deductions are fully reconciled, what is each SKU's true landed cost and net effective margin—and which specific variances or deductions require immediate action?**
 
-> **Try the workflow:** [Open the Interactive Browser Demo](https://hyvoid.github.io/landed-cost-calculator-excel/) — Explore a representative landed-cost calculation and variance reconciliation workflow in your browser. This experience demonstrates the problem-solving process; it does not include the full multi-sheet analysis, custom rule dictionaries, or offline audit capabilities of the Excel workbooks.
+> **Try the workflow:** [Open the Interactive Browser Demo](https://hyvoid.github.io/landed-cost-calculator-excel/). Explore a representative landed-cost calculation and variance reconciliation workflow in your browser. This experience demonstrates the problem-solving process; it does not include the full multi-sheet analysis, custom rule dictionaries, or offline audit capabilities of the Excel workbooks.
 >
-> **Use the Excel workbooks:** [Choose Your Edition on Theseus Workshop (Free Edition or Paid Benchmark Edition)](https://www.theseusworkshop.com/l/adxwd?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=landed-cost-calculator) — Select the **Free Edition** for PO-to-actual shipment variance & retailer deduction recovery, or upgrade to the **Paid Benchmark Edition** (which includes the untouched 7-sheet core workbook plus the standalone English benchmark dataset `Landed_Cost_Benchmark_Dataset_EN.xlsx` with 6 structured test scenarios) for independent multi-basis cost allocation and 3PL/ERP Web Service API reconciliation. Both options are selected on the same product page, and the paid edition is backed by a 30-day money-back guarantee.
+> **Use the Excel workbooks:** [Choose Your Edition on Theseus Workshop (Free Edition or Paid Benchmark Edition)](https://www.theseusworkshop.com/l/adxwd?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=landed-cost-calculator). Select the **Free Edition** for PO-to-actual shipment variance & retailer deduction recovery, or upgrade to the **Paid Benchmark Edition** (which includes the untouched 7-sheet core workbook plus the standalone English benchmark dataset `Landed_Cost_Benchmark_Dataset_EN.xlsx` with 6 structured test scenarios) for independent multi-basis cost allocation and 3PL/ERP Web Service API reconciliation. Both options are selected on the same product page, and the paid edition is backed by a 30-day money-back guarantee.
 
 ## Browser Demo vs. Free Edition vs. Paid Benchmark Edition at a Glance
 
@@ -454,13 +454,13 @@ This product is maintained and improved through practical use and user feedback.
 
 ## About Theseus Workshop
 
-**Practical industry frameworks, simplified into everyday Excel tools.**
+**Practical Tools for Clearer Business Decisions.**
 
-Theseus Workshop turns established business and operational logic into practical, lightweight decision tools. Our focus is to make useful analysis accessible through familiar spreadsheets, with clear workflows and without unnecessary software complexity.
+Theseus Workshop turns recurring operational and industry logic into editable, unlocked Excel workbooks and operational guides. We build focused spreadsheet systems for teams and independent operators who need traceable calculations in familiar tools.
 
-* **Get this tool (Free & Paid Benchmark Editions):** [Theseus Workshop Product Page](https://www.theseusworkshop.com/l/adxwd?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=landed-cost-calculator)
-
-* **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com)
+- **Get this workbook (Free Edition & Paid Benchmark Edition):** [View Landed Cost Benchmark & Reconciliation Tool in the Workshop](https://www.theseusworkshop.com/l/adxwd?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=landed-cost-calculator)
+- **Explore all nine domains on GitHub:** [Business Decision Toolbox](https://github.com/HyVoid/business-decision-toolbox)
+- **Publisher standards and background:** [About Theseus Workshop](https://github.com/HyVoid/HyVoid)
 
 ### Companion Tools
 
@@ -488,16 +488,19 @@ The documentation and browser demo files hosted in this GitHub repository are li
 
 *Note on Excel workbook deliverables:* The downloadable **Free Edition** and **Paid Benchmark Edition** Excel workbooks (`.xlsx`), along with the standalone benchmark dataset (`Landed_Cost_Benchmark_Dataset_EN.xlsx`) distributed through Theseus Workshop, are separate deliverables governed by their applicable access and usage terms on the product page rather than the repository's Apache 2.0 license.
 
-## Stay Connected with Theseus Workshop
+## Keep Thinking with Theseus Workshop
 
-This workbook is part of a wider collection of practical tools for recurring business decisions. **Theseus Workshop** turns established business and industry logic into straightforward Excel tools that everyday operators can use—without unnecessary software complexity.
+Every repository in Theseus Workshop documents the logic behind a recurring operational decision. Pick up where it helps most:
 
-If you would like to hear about new tools, practical workflow ideas, and updates from our work, you are welcome to follow along *(completely optional)*:
+1. **Put this method to work:** [View Landed Cost Benchmark & Reconciliation Tool in the Workshop](https://www.theseusworkshop.com/l/adxwd?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=landed-cost-calculator) to compare the Free Edition and Paid Benchmark Edition, inspect workbook previews, and download the editable Excel workbook.
+2. **Read the logic behind the numbers:** [Explore the Journal](https://blog.theseusworkshop.com/) for operational guides on calculation rules, assumptions, and decision trade-offs.
+3. **Look through other operational domains:** [Browse the Workshop](https://theseusworkshop.com/) to inspect editable workbooks and free starter sheets across nine domains. Buying is optional.
+4. **Follow for the long term:** [Subscribe by email](https://theseusworkshop.com/subscribe) or follow the [RSS feed](https://blog.theseusworkshop.com/feed.xml) for quiet notes on new operational guides, free starter sheets, and domain workbooks.
 
-1. **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com)
+---
 
-2. **Read the Journal:** [learn the magic here](https://blog.theseusworkshop.com/)
+**Theseus Workshop**  
+*Stay Curious. Choose Thoughtfully. Deliver Reliably.*
 
-3. **subscribe to our latest updates:** [let's see what's cool next](https://theseusworkshop.com/subscribe)
-
-Thank you again for being part of **Theseus Workshop**. We hope this toolkit makes your import costing, freight reconciliation, and margin recovery clearer, smoother, and more rewarding.
+Build the judgment everyday work rarely teaches.  
+**Keep thinking with Theseus Workshop.**
